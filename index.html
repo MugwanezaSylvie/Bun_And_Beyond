@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Bun & Beyond</title>
+  </head>
+  <body>
+    <header
+      class="bg-[url('BackImagedk.jpg')] bg-center bg-cover h-[800px] px-50 pt-10 w-470 mx-3 mt-3"
+    >
+      <nav class="flex justify-between items-center">
+        <div class="flex items-center gap-4">
+          <img src="editedburger.png" />
+          <h1 class="text-white text-8xl">Bun & Beyond</h1>
+        </div>
+        <ul class="text-white text-[22px] flex gap-8">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="pt-20">
+        <h2 class="text-white text-lg text-[45px] font-bold">
+          Buns That Impress,<br />Burgers That Beyond!
+        </h2>
+        <p class="text-white text-[20px] pb-20">
+          We serve more than just burgers we craft unforgettable <br />flavors
+          with every bite. Our buns impress, and our burgers go <br />beyond the
+          ordinary to deliver a trulyexceptional experience.
+        </p>
+
+        <a href="#sellers">
+          <button
+            class="text-white bg-orange-400 w-[230px] h-[60px] text-[22px] cursor-pointer border-0 rounded-[5px]"
+          >
+            Our Best Sellers
+          </button></a
+        >
+        <a href="contact.html">
+          <button
+            class="text-white ml-[20px] w-[180px] h-[60px] text-[23px] border-[2px] cursor-pointer rounded-[5px]"
+          >
+            Contact Us
+          </button>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid grid-cols-2 md:grid-cols-2 w-470 mx-3">
+        <div
+          class="bg-[url('Oburger.jpg')] bg-center bg-cover flex flex-col h-[400px] sm:h-[400px] lg:[500px]"
+        ></div>
+        <div
+          class="bg-[url('wall.jpg')] bg-center bg-cover flex flex-col items-center text-center h-[400px] px-6 py-16"
+        >
+          <h2
+            class="text-white text-[40px] font-bold sm:text-3xl lg:text-4xl mb-6"
+          >
+            Burgers That Go Beyond <br />
+            at Bun & Beyond
+          </h2>
+          <h3 class="text-white text-base text-[20px] sm:text-lg mb-8">
+            We’re redefining the burger experience. From our perfectly crafted
+            buns to <br />mouthwatering, flavor-packed burgers, every bite takes
+            you beyond the <br />ordinary. Join us for a taste that’s as bold as
+            it is unforgettable
+          </h3>
+          <a href="menu.html">
+            <button
+              class="text-white font-semibold bg-orange-400 w-[230px] h-[60px] text-[22px] border-0 cursor-pointer rounded-[5px]"
+            >
+              Explore our menu
+            </button></a
+          >
+        </div>
+      </section>
+      <section id="sellers" class="px-4 lg:px-10 py-10 w-470">
+        <div class="text-center">
+          <img src="Bottle.png" class="mx-auto mt-5 mb-5" />
+          <h2 class="text-4xl font-medium">Top-Selling Burgers</h2>
+          <p class="text-2xl text-gray-400 mt-5 mb-20">
+            Our burgers are crafted to satisfy every craving,<br />but these fan
+            favorites always steal the show.
+          </p>
+        </div>
+      </section>
+      <section>
+        <div
+          class="flex flex-row items-center mx-auto gap-10 mb-12 w-470 justify-center"
+        >
+          <img src="Burger1.png" />
+          <div class="text-left">
+            <h3 class="text-[40px] font-medium">The Beyond Burger</h3>
+            <p class="text-orange-400 text-[25px]">$10.00</p>
+            <p class="text-[20px]">
+              A juicy, flavorful patty with fresh lettuce, tomatoes, onions,
+              <br />pickles, and our special signature sauce.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex justify-center w-470 mb-12">
+          <hr class="w-[300px] border-1 border-gray-300" />
+        </div>
+
+        <div
+          class="flex flex-row items-center mx-auto gap-10 mb-12 w-470 justify-center"
+        >
+          <img src="Burger2.png" class="pl-13" />
+          <div class="text-left">
+            <h3 class="text-[40px] font-medium">Smash Burger</h3>
+            <p class="text-orange-400 text-[25px]">$8.00</p>
+            <p class="text-[20px]">
+              Two perfectly smashed patties with melted cheese, crispy bacon,
+              <br />lettuce, tomato, and a dollop of mayo.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex justify-center w-470 mb-12">
+          <hr class="w-[300px] border-1 border-gray-300" />
+        </div>
+
+        <div
+          class="flex flex-row items-center mx-auto gap-10 mb-60 w-470 justify-center"
+        >
+          <img src="Burger3.png" class="pr-2" />
+          <div class="text-left">
+            <h3 class="text-[40px] font-medium">BBQ Bacon Deluxe</h3>
+            <p class="text-orange-400 text-[25px]">$14.96</p>
+            <p class="text-[20px]">
+              Grilled to perfection with smoky BBQ sauce, crispy bacon,
+              <br />cheddar cheese, lettuce, and pickles.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-black text-white py-9 m-3 mb-3 w-470">
+      <div class="flex flex-row mx-auto justify-between max-w-3xl pt-7 pb-4">
+        <img src="Top burner.png" />
+
+        <ul>
+          <li class="font-semibold">Quick links</li>
+          <a href="about.html"> <li>About</li></a>
+          <a href="menu.html"><li>Menu</li></a>
+        </ul>
+        <ul>
+          <li class="font-semibold">Resources</li>
+          <li>Blog</li>
+          <li>Order Online</li>
+        </ul>
+        <ul>
+          <li class="font-semibold">Contact Information</li>
+          <li>320-555-5555</li>
+          <li>infoegmail.com</li>
+        </ul>
+      </div>
+      <hr class="mx-auto max-w-4xl border-gray-600 pb-4" />
+      <p class="text-center">Bun & Beyond</p>
+    </footer>
+  </body>
+</html>
